@@ -1804,3 +1804,38 @@ body {
   70% { box-shadow: 0 0 0 10px rgba(197, 160, 89, 0); }
   100% { box-shadow: 0 0 0 0 rgba(197, 160, 89, 0); }
 }
+
+/* Temporary Fullscreen Error Overlay */
+body.site-error-active {
+  overflow: hidden;
+  background-color: #000000;
+}
+
+body.site-error-active #videoIntroOverlay,
+body.site-error-active #introCoverOverlay,
+body.site-error-active #appWrapper,
+body.site-error-active #musicBtn {
+  display: none !important;
+}
+
+.site-error-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background-color: #000000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.site-error-img {
+  width: 100%;
+  height: 100%;
+  max-width: 900px;
+  max-height: 90vh;
+  object-fit: contain;
+  display: block;
+  user-select: none;
+  -webkit-user-drag: none;
+}
