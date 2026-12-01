@@ -1,6 +1,5 @@
 // Wait for DOM content to load
 document.addEventListener('DOMContentLoaded', () => {
-  if (document.body.classList.contains('site-error-active')) return;
   
   // 1. Intersection Observer for Smooth Scroll-Up Animations
   const revealElements = document.querySelectorAll('.scroll-reveal');
